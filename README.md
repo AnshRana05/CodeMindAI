@@ -210,3 +210,5 @@ The app will open at `http://localhost:3000`
 
 MIT
 
+
+Collaborator: Anish Kumar Singh (anish0001-tech)
