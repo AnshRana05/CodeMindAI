@@ -23,3 +23,12 @@ app.include_router(history.router, prefix="/api/history", tags=["History"])
 @app.get("/api/health")
 def health_check():
     return {"status": "healthy", "app": "CodeMind AI"}
+
+@app.get("/")
+async def root():
+    return {
+        "message": "Welcome to CodeMind AI API",
+        "status": "running",
+        "docs": "/docs",
+        "health": "/api/health"
+    }
