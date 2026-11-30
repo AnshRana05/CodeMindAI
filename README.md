@@ -123,15 +123,17 @@ npm install
 
 ## Environment Variables
 
-Create `backend/.env`:
+Copy `backend/.env.example` to `backend/.env` and fill in your own values (never commit `.env`):
 
 ```env
-SECRET_KEY=codemind-super-secret-key-change-in-production
+SECRET_KEY=replace-with-a-strong-random-secret
 GEMINI_API_KEY=your_gemini_api_key_here
 OPENAI_API_KEY=your_openai_api_key_here
 AI_PROVIDER=gemini
 DATABASE_URL=sqlite:///./codemind.db
 ```
+
+Generate a strong `SECRET_KEY` with `python -c "import secrets; print(secrets.token_urlsafe(48))"`.
 
 Get a free API key from [Google AI Studio](https://aistudio.google.com/) or [OpenAI](https://platform.openai.com/).
 

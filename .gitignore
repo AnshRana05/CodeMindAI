@@ -70,6 +70,16 @@ web_modules/
 .env.*
 !.env.example
 
+# Secrets and credentials
+.envrc
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
